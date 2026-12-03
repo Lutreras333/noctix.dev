@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The record — Noctix</title>
-  <meta name="description" content="The unattended run record of the flagship billing system — appended after every cycle, counts only, published with the client's approval.">
+  <meta name="description" content="The unattended run record of the flagship billing system: transcribed in batches, counts only, published with the company's approval.">
   <link rel="canonical" href="https://noctix.dev/runs.html">
   <meta property="og:title" content="The record — Noctix">
-  <meta property="og:description" content="The system keeps its own log: every unattended cycle, appended as it happens.">
+  <meta property="og:description" content="The system keeps its own log: the cycles the runner reported, transcribed in batches.">
   <meta property="og:url" content="https://noctix.dev/runs.html">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://noctix.dev/assets/og.jpg">
@@ -55,8 +55,9 @@
         <p class="chapter">The record</p>
         <div class="print-head">
           <h2>The system keeps its own log.</h2>
-          <p>Below is the unattended run record of the flagship billing system — every cycle since the night it first ran, transcribed from the reports the run writes for itself. <strong>Counts only, published with the client’s approval:</strong> no shipment, party, or price data leaves the system.</p>
-          <p>Read it the way the system writes it: <code>ok</code> means nothing needed a human. <code>to check</code> is work the run queued for review rather than deciding alone. <code>problems</code> is the run refusing to decide alone — a document not yet received, two sources that disagree, a figure it could not verify — flagged, escalated to a person, and nothing billed from it until that person rules. Most are flights waiting on a carrier or handler document, and they clear on a later run. Steps grew from 12 to as many as 34 as new slices of the operation shipped.</p>
+          <p>Below is the unattended run record of the flagship billing system: every cycle the runner reported since the night it first ran. Entries are transcribed in batches, so the record trails the runner; the last entry is dated in the table. Five August days carry a single entry. <strong>Counts only, published with the company’s approval:</strong> no shipment, party, or price data leaves the system.</p>
+          <p>Read it the way the system writes it: <code>ok</code> means nothing needed a human. <code>to check</code> is work the run queued for review rather than deciding alone. <code>problems</code> is the run refusing to decide alone: a document not yet received, two sources that disagree, a figure it could not verify. Each is flagged, escalated to a person, and nothing billed from it until that person rules. Most are flights waiting on a carrier or handler document, and they clear on a later run. Steps grew from 12 to as many as 47 as new slices of the operation shipped.</p>
+          <p>Most rows carry flagged items. That is the design: a figure that fails a gate holds its flight for a person, and the count stays in the row. A flight that passes its gates is billed with no human step.</p>
         </div>
 
         <div class="ledger-wrap" tabindex="0" role="region" aria-label="Run record, newest first">
@@ -292,8 +293,8 @@
   <footer class="foot">
     <div class="foot-ticker" aria-hidden="true">
       <div class="foot-ticker-track">
-        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps / 1,255 tests / 470/470 shipments / 0 manual steps / runs 2x/day / 09:00 + 21:00 ET / air-cargo logistics, South America to Miami</span>
-        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps / 1,255 tests / 470/470 shipments / 0 manual steps / runs 2x/day / 09:00 + 21:00 ET / air-cargo logistics, South America to Miami</span>
+        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps on the latest recorded cycle / 1,255 tests in CI / 470/470 shipments on the three flights checked / 0 human steps on a flight that passes its gates / runs twice a day / air-cargo logistics, South America to Miami</span>
+        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps on the latest recorded cycle / 1,255 tests in CI / 470/470 shipments on the three flights checked / 0 human steps on a flight that passes its gates / runs twice a day / air-cargo logistics, South America to Miami</span>
       </div>
     </div>
     <div class="shell">
@@ -315,7 +316,7 @@
       <span class="field-notes">Field notes: 6 instruments concealed in this survey.<span data-found hidden></span></span>
       <div class="foot-base">
         <span class="foot-coords">25.7617 N / 80.1918 W - MIA / ET <span data-foottime></span></span>
-        <span class="status"><span class="beacon"></span> systems nominal</span>
+        <span class="status"><span class="beacon"></span> record to <!--nx:latest-entry-->17‑Nov 08:19 ET<!--/nx:latest-entry--></span>
         <span>© <span data-year>2026</span> Noctix — software that runs itself.</span>
       </div>
     </div>

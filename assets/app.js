@@ -221,7 +221,7 @@
     if (!steps.length) return;
     var glyphs = steps.map(function (s) { return s.querySelector('.glyph'); });
     var clock = stage.querySelector('[data-clock]');
-    var runs = ['09:00', '21:00'];   /* ET, matching the real cadence */
+    var runs = ['08:15', '20:15'];   /* ET in winter; the schedule is fixed in UTC, so it reads an hour later in summer */
     var runIdx = 0;
     var timer = 0;
     var holds = Object.create(null);
@@ -387,7 +387,7 @@
   });
 
   /* ── Next scheduled run ─────────────────────────────────────
-     The verified cadence is 09:00 and 21:00 America/New_York. This
+     The schedule is fixed in UTC, so it reads about 09:15 and 21:15 America/New_York in summer and 08:15 and 20:15 in winter. This
      shipped as a fixed 02:00/14:00 UTC, which is only the EST
      conversion - an hour wrong for the eight months the zone is on EDT,
      and wrong on screen the whole time the site has been live. The
@@ -395,7 +395,7 @@
      derived locally: no backend implied, nothing fabricated. */
 
   var ET = 'America/New_York';
-  var RUN_HOURS = [9, 21];
+  var RUN_HOURS = [9, 21];   /* placeholder while the countdown is off; derive from the UTC pair before re-enabling */
 
   var etHourOf = (function () {
     var fmt;
@@ -1406,7 +1406,7 @@
         vNext.textContent = pad(etHourOf(next)) + ':00 · in ' +
           Math.floor(mins / 60) + 'h ' + (mins % 60) + 'm';
       }
-      vProof.textContent = '105 tests · 470/470 shipments verified';
+      vProof.textContent = '1,255 tests in CI · 470/470 on the three flights checked';
     };
 
     /* The document listener exists only while the popover is open —

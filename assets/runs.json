@@ -1,8 +1,8 @@
 {
  "meta": {
   "updated": "2026-11-17",
-  "approved": "Published with the client's approval. Counts only — no shipment, party, or price data leaves the system.",
-  "source": "Transcribed from the run's own daily reports; an entry is appended after each cycle."
+  "approved": "Published with the company's approval. Counts only: no shipment, party, or price data leaves the system.",
+  "source": "Transcribed in batches from the reports the run writes for itself after each cycle; the date of the last entry is in meta.updated."
  },
  "runs": [
   {

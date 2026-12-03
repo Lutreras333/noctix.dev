@@ -79,7 +79,7 @@
           <span class="line" style="--i:0"><span class="line-i">Proof, not</span></span>
           <span class="line" style="--i:1"><span class="line-i"><span class="em em-metal">promises</span></span></span>
         </h1>
-        <p class="lede enter" style="--i:3">One flagship system in production, trusted with real money every day. More case studies as they ship.</p>
+        <p class="lede enter" style="--i:3">One system in production, trusted with real money every day.</p>
       </div>
     </section>
 
@@ -88,10 +88,11 @@
         <p class="chapter">01 / Case study</p>
         <h2 class="reveal" style="margin-top:clamp(2.5rem,5vw,4rem)">WWCARGO billing platform</h2>
         <p class="reveal" style="max-width:46rem;margin-top:1rem">End-to-end billing automation for an air-cargo logistics operation running South America to Miami.</p>
+        <p class="reveal" style="max-width:46rem;margin-top:1rem">Lucas built this system and runs it as the company's software engineer. Noctix is the pre-launch studio offering the same kind of work.</p>
         <div class="brief reveal">
-          <div><span class="brief-k">Client</span><span class="brief-v">Air-cargo logistics operator<br>South America to Miami</span></div>
+          <div><span class="brief-k">Built at</span><span class="brief-v">WWCARGO, as its software engineer<br>South America to Miami</span></div>
           <div><span class="brief-k">Scope</span><span class="brief-v">Automation · Integrations<br>Custom software · Operations</span></div>
-          <div><span class="brief-k">Outcome</span><span class="brief-v">A billing department that<br>runs without a person in it</span></div>
+          <div><span class="brief-k">Outcome</span><span class="brief-v">Flights that pass their gates<br>are billed with no human step</span></div>
         </div>
       </div>
     </section>
@@ -101,7 +102,7 @@
          verified figures live here; nothing is invented. -->
     <section class="section" id="record" style="padding-top:0;padding-bottom:var(--space-chapter)">
       <div class="shell">
-        <p class="chapter">02 / The record<span class="chapter-sub">live production figures</span></p>
+        <p class="chapter">02 / The record<span class="chapter-sub">production figures</span></p>
       </div>
       <div class="monument reveal">
         <p class="monument-num" data-count="34" data-suffix="/34">34/34</p>
@@ -115,11 +116,11 @@
           </div>
           <div class="record-row reveal" data-delay="70">
             <span class="record-num">470/470</span>
-            <span class="record-cap">shipments reconciled to the exact kilogram — verified against source</span>
+            <span class="record-cap">shipments of the three flights it was checked against, reproduced to the exact kilogram. A one-time validation, not a per-run count</span>
           </div>
           <div class="record-row reveal" data-delay="140">
             <span class="record-num">2x/day</span>
-            <span class="record-cap">unattended runs, at 09:00 and 21:00 ET</span>
+            <span class="record-cap">unattended runs, morning and evening ET</span>
           </div>
         </div>
       </div>
@@ -148,12 +149,12 @@
 
     <section class="section" id="built" style="padding-top:0;padding-bottom:var(--space-chapter)">
       <div class="shell">
-        <p class="chapter">05 / What Noctix built</p>
+        <p class="chapter">05 / What was built</p>
         <div class="prose reveal" style="margin-top:clamp(2.5rem,5vw,4rem)">
           <h2 style="margin-top:0">A system that closes the loop on its own</h2>
-          <p>The platform runs the entire billing cycle without an operator. It detects the flight through the logistics platform's API, ingests shipment manifests and vendor PDFs, writes formatted ledgers with live formulas, and generates customer invoices and vendor bills in QuickBooks.</p>
+          <p>The platform runs the billing cycle unattended and holds any flight that fails a gate for a person. It detects the flight through the logistics platform's API, ingests shipment manifests and vendor PDFs, writes formatted ledgers with live formulas, and generates customer invoices and vendor bills in QuickBooks.</p>
           <p class="pull">Because the system moves real money, nothing is written on trust. Every value is re-checked against its source document before it executes — and if the numbers don't reconcile, the transaction halts and a human is called.</p>
-          <p>That ordering matters. A deterministic core does all of the real work, and an AI exception-handler is summoned only when the deterministic layer flags something it can't account for. The clever part stays on a short leash; the boring part is what you trust with the money.</p>
+          <p>That ordering matters. A deterministic core does the real work. The only model call inside the cycle reads scanned air waybills, and its output is cross-checked against the manifest. AI agents never run the pipeline; when the run flags something, a person hands them its report to investigate. The boring part is what you trust with the money.</p>
         </div>
       </div>
     </section>
@@ -196,7 +197,7 @@
         <p class="chapter">07 / The ledger, in print<span class="chapter-sub">the real column structure, sample data</span></p>
         <div class="print-head">
           <h2>What the system actually writes</h2>
-          <p>The ledger below carries the real column structure and the real live formulas the platform writes into the books — including the one that decides what a shipment costs. <strong>Every consignee, waybill, weight and rate here is invented sample data.</strong> The client's own figures are theirs, not ours. The run's own log is public: <a href="/runs.html">the record</a>, appended every cycle.</p>
+          <p>The ledger below carries the real column structure and the real live formulas the platform writes into the books, including the one that decides what a shipment costs. <strong>Every consignee, waybill, weight and rate here is invented sample data.</strong> The company's own figures stay in its books. The run's own log is public: <a href="/runs.html">the record</a>, transcribed in batches.</p>
         </div>
 
         <div class="ledger-wrap bleed reveal" tabindex="0" role="region"
@@ -236,7 +237,7 @@
         <div class="note-rows">
           <div class="nrow reveal">
             <h3>Weights the vendor API doesn't expose</h3>
-            <p>Billing weight had to be reconstructed from incomplete data — verified exact to the kilogram across 470 of 470 shipments.</p>
+            <p>Billing weight had to be reconstructed from incomplete data. The rule reproduces the hand-billed weight to the kilogram on all 470 shipments of the three flights it was checked against.</p>
           </div>
           <div class="nrow reveal" data-delay="70">
             <h3>Machine-gated financial controls</h3>
@@ -249,10 +250,6 @@
           <div class="nrow reveal" data-delay="210">
             <h3>1,255 tests in CI</h3>
             <p>Nothing reaches the runner without passing first.</p>
-          </div>
-          <div class="nrow reveal" data-delay="280">
-            <h3>One-script migration</h3>
-            <p>Moving the whole system to a new machine is a single command, not a weekend.</p>
           </div>
         </div>
         <p class="techline reveal">Python / Google Sheets API / Gmail API / QuickBooks Online API / GitHub Actions CI / Windows Server VPS</p>
@@ -283,8 +280,8 @@
   <footer class="foot">
     <div class="foot-ticker" aria-hidden="true">
       <div class="foot-ticker-track">
-        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps / 1,255 tests / 470/470 shipments / 0 manual steps / runs 2x/day / 09:00 + 21:00 ET / air-cargo logistics, South America to Miami</span>
-        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps / 1,255 tests / 470/470 shipments / 0 manual steps / runs 2x/day / 09:00 + 21:00 ET / air-cargo logistics, South America to Miami</span>
+        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps on the latest recorded cycle / 1,255 tests in CI / 470/470 shipments on the three flights checked / 0 human steps on a flight that passes its gates / runs twice a day / air-cargo logistics, South America to Miami</span>
+        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps on the latest recorded cycle / 1,255 tests in CI / 470/470 shipments on the three flights checked / 0 human steps on a flight that passes its gates / runs twice a day / air-cargo logistics, South America to Miami</span>
       </div>
     </div>
     <div class="shell">
@@ -306,7 +303,7 @@
       <span class="field-notes">Field notes: 6 instruments concealed in this survey.<span data-found hidden></span></span>
       <div class="foot-base">
         <span class="foot-coords">25.7617 N / 80.1918 W - MIA / ET <span data-foottime></span></span>
-        <span class="status"><span class="beacon"></span> systems nominal</span>
+        <span class="status"><span class="beacon"></span> record to <!--nx:latest-entry-->17‑Nov 08:19 ET<!--/nx:latest-entry--></span>
         <span>© <span data-year>2026</span> Noctix — software that runs itself.</span>
       </div>
     </div>
