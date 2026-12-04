@@ -48,7 +48,7 @@
        a hunt that ends in silence reads as a hunt that was never
        there — and points at the sixth without giving it away. */
     el.textContent = n === FOUND_KEYS.length
-      ? ' survey complete — the sixth keeps its own counsel.'
+      ? ' survey complete: the sixth keeps its own counsel.'
       : ' ' + n + ' located.';
     el.hidden = false;
   };
@@ -67,8 +67,8 @@
       document.body.appendChild(note);
     }
     note.textContent = n === FOUND_KEYS.length
-      ? 'field note — survey complete'
-      : 'field note — ' + n + ' of ' + FOUND_KEYS.length + ' located';
+      ? 'field note: survey complete'
+      : 'field note: ' + n + ' of ' + FOUND_KEYS.length + ' located';
     /* The record ticket rides in-flow at the hero's foot, and at rest
        it often sits in this corner. Ask geometry rather than class, so
        the two stack and neither overlaps. Measured at show time: a find
@@ -1240,7 +1240,7 @@
 
     var l1  = padTo('   N');
     var l2a = ' W-+-E   ';
-    var l2b = padTo(l2a + 'NOCTIX — software that runs itself.').slice(l2a.length);
+    var l2b = padTo(l2a + 'NOCTIX: software that runs itself.').slice(l2a.length);
     var l3a = '   S     ';
     var l3b = padTo(l3a + 'curious? lucas@noctix.dev').slice(l3a.length);
 
@@ -1291,7 +1291,7 @@
       if (running) return;
       running = true;
       was = document.title;
-      document.title = was + ' — first light';
+      document.title = was + ': first light';
       document.documentElement.classList.add('first-light');
       failsafe = setTimeout(end, 10000);
       found('dawn');
@@ -1406,7 +1406,7 @@
         vNext.textContent = pad(etHourOf(next)) + ':00 · in ' +
           Math.floor(mins / 60) + 'h ' + (mins % 60) + 'm';
       }
-      vProof.textContent = '1,255 tests in CI · 470/470 on the three flights checked';
+      vProof.textContent = '1,260 tests before every push, 1,255 again in CI · 470/470 on the three flights checked';
     };
 
     /* The document listener exists only while the popover is open —

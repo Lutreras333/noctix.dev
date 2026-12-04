@@ -1377,7 +1377,7 @@ h3 {
 /* The verification step is the claim the whole case study rests on, so
    it gets the one ring in the hero when it passes. We dramatise the gate
    PASSING, never a failure: a prospect should not watch this studio's
-   flagship billing system halt on the homepage. */
+   WWCARGO billing platform halt on the homepage. */
 .step[data-gate] .glyph { position: relative; }
 .step[data-gate] .glyph::after {
   content: '';
@@ -2781,7 +2781,7 @@ h3 {
 
 /* ── The transient divider (about) ─────────────────────────
    A thin scenographic band: one disturbance, then steady state —
-   the shape every Noctix system is built to draw. lighten sinks the
+   the shape every NOCTIX system is built to draw. lighten sinks the
    photograph's black field into the page, so only the trace exists. */
 .transient-band {
   margin: 0;

@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The record — Noctix</title>
-  <meta name="description" content="The unattended run record of the flagship billing system: transcribed in batches, counts only, published with the company's approval.">
+  <title>The record | NOCTIX</title>
+  <meta name="description" content="The unattended run record of the WWCARGO billing platform: transcribed in batches, counts only, published with the company's approval.">
   <link rel="canonical" href="https://noctix.dev/runs.html">
-  <meta property="og:title" content="The record — Noctix">
+  <meta property="og:title" content="The record | NOCTIX">
   <meta property="og:description" content="The system keeps its own log: the cycles the runner reported, transcribed in batches.">
   <meta property="og:url" content="https://noctix.dev/runs.html">
   <meta property="og:type" content="website">
@@ -31,7 +31,7 @@
 
   <header class="masthead">
     <div class="shell">
-      <a class="mark" href="/" aria-label="Noctix — home">
+      <a class="mark" href="/" aria-label="NOCTIX home">
         <svg width="19" height="19" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><g><path d="M63.00 32.00Q55.99 32.64 48.97 33.01Q43.00 32.20 37.00 32.00Q43.00 31.80 48.97 30.99Q55.99 31.36 63.00 32.00Z"/><path d="M1.00 32.00Q8.01 31.36 15.03 30.99Q21.00 31.80 27.00 32.00Q21.00 32.20 15.03 33.01Q8.01 32.64 1.00 32.00Z"/><path d="M32.00 7.50Q32.63 13.01 32.99 18.54Q32.20 22.75 32.00 27.00Q31.80 22.75 31.01 18.54Q31.37 13.01 32.00 7.50Z"/><path d="M32.00 56.50Q31.37 50.99 31.01 45.46Q31.80 41.25 32.00 37.00Q32.20 41.25 32.99 45.46Q32.63 50.99 32.00 56.50Z"/><path d="M41.90 22.10L35.52 29.04L34.96 28.48Z"/><path d="M41.90 41.90L34.96 35.52L35.52 34.96Z"/><path d="M22.10 41.90L28.48 34.96L29.04 35.52Z"/><path d="M22.10 22.10L29.04 28.48L28.48 29.04Z"/><path d="M35.83 22.76L33.98 27.85L33.54 27.66Z"/><path d="M41.24 28.17L36.34 30.46L36.15 30.02Z"/><path d="M41.24 35.83L36.15 33.98L36.34 33.54Z"/><path d="M35.83 41.24L33.54 36.34L33.98 36.15Z"/><path d="M28.17 41.24L30.02 36.15L30.46 36.34Z"/><path d="M22.76 35.83L27.66 33.54L27.85 33.98Z"/><path d="M22.76 28.17L27.85 30.02L27.66 30.46Z"/><path d="M28.17 22.76L30.46 27.66L30.02 27.85Z"/></g><circle cx="32" cy="32" r="4.3" fill="none" stroke="currentColor" stroke-width="1.9"/></svg>
         <span class="wordmark">NOCTIX</span>
       </a>
@@ -55,9 +55,10 @@
         <p class="chapter">The record</p>
         <div class="print-head">
           <h2>The system keeps its own log.</h2>
-          <p>Below is the unattended run record of the flagship billing system: every cycle the runner reported since the night it first ran. Entries are transcribed in batches, so the record trails the runner; the last entry is dated in the table. Five August days carry a single entry. <strong>Counts only, published with the company’s approval:</strong> no shipment, party, or price data leaves the system.</p>
+          <p>Below is the unattended run record of the WWCARGO billing platform: every cycle the runner reported since the night it first ran. Entries are transcribed in batches, so the record trails the runner; the last entry is dated in the table. Five August days carry a single entry. <strong>Counts only, published with the company’s approval:</strong> no shipment, party, or price data leaves the system.</p>
           <p>Read it the way the system writes it: <code>ok</code> means nothing needed a human. <code>to check</code> is work the run queued for review rather than deciding alone. <code>problems</code> is the run refusing to decide alone: a document not yet received, two sources that disagree, a figure it could not verify. Each is flagged, escalated to a person, and nothing billed from it until that person rules. Most are flights waiting on a carrier or handler document, and they clear on a later run. Steps grew from 12 to as many as 47 as new slices of the operation shipped.</p>
           <p>Most rows carry flagged items. That is the design: a figure that fails a gate holds its flight for a person, and the count stays in the row. A flight that passes its gates is billed with no human step.</p>
+          <p>The public case study describes the cycle as five stages. Each stage is several named steps, and the run report counts those steps: <!--nx:latest-steps-->34/34<!--/nx:latest-steps--> on the last recorded cycle, <!--nx:latest-entry-->17‑Nov 08:19 ET<!--/nx:latest-entry-->.</p>
         </div>
 
         <div class="ledger-wrap" tabindex="0" role="region" aria-label="Run record, newest first">
@@ -65,10 +66,10 @@
             <thead><tr><th>DATE</th><th>RUN</th><th>STEPS OK</th><th>FLAGGED</th><th>QUEUE</th></tr></thead>
             <tbody>
 <tr data-status="check"><td class="rd">11‑17</td><td>08:19 ET</td><td class="rs">34/34</td><td class="rf">1 to check</td><td class="rw">5 waiting</td></tr>
-<tr data-status="ok"><td class="rd">11‑16</td><td>20:18 ET</td><td class="rs">31/31</td><td class="rf">—</td><td class="rw">4 waiting</td></tr>
+<tr data-status="ok"><td class="rd">11‑16</td><td>20:18 ET</td><td class="rs">31/31</td><td class="rf">none</td><td class="rw">4 waiting</td></tr>
 <tr data-status="check"><td class="rd">11‑16</td><td>08:13 ET</td><td class="rs">31/31</td><td class="rf">1 to check</td><td class="rw">2 waiting</td></tr>
 <tr data-status="check"><td class="rd">11‑15</td><td>20:11 ET</td><td class="rs">31/31</td><td class="rf">2 to check</td><td class="rw">2 waiting</td></tr>
-<tr data-status="ok"><td class="rd">11‑15</td><td>14:47 ET</td><td class="rs">32/32</td><td class="rf">—</td><td class="rw">2 waiting</td></tr>
+<tr data-status="ok"><td class="rd">11‑15</td><td>14:47 ET</td><td class="rs">32/32</td><td class="rf">none</td><td class="rw">2 waiting</td></tr>
 <tr data-status="flagged"><td class="rd">11‑15</td><td>08:19 ET</td><td class="rs">33/33</td><td class="rf">3 problems · 1 to check</td><td class="rw">5 waiting</td></tr>
 <tr data-status="flagged"><td class="rd">11‑14</td><td>20:13 ET</td><td class="rs">33/33</td><td class="rf">2 problems · 3 to check</td><td class="rw">5 waiting</td></tr>
 <tr data-status="flagged"><td class="rd">11‑14</td><td>08:11 ET</td><td class="rs">32/32</td><td class="rf">1 problem · 2 to check</td><td class="rw">5 waiting</td></tr>
@@ -264,28 +265,28 @@
 <tr data-status="flagged"><td class="rd">08‑11</td><td>21:20 ET</td><td class="rs part">16/19</td><td class="rf">9 problems · 7 to check</td><td class="rw">7 waiting</td></tr>
 <tr data-status="flagged"><td class="rd">08‑11</td><td>09:10 ET</td><td class="rs part">14/15</td><td class="rf">1 problem</td><td class="rw">6 waiting</td></tr>
 <tr data-status="check"><td class="rd">08‑10</td><td>21:07 ET</td><td class="rs">16/16</td><td class="rf">3 to check</td><td class="rw">11 waiting</td></tr>
-<tr data-status="ok"><td class="rd">08‑10</td><td>09:07 ET</td><td class="rs">16/16</td><td class="rf">—</td><td class="rw">10 waiting</td></tr>
-<tr data-status="ok"><td class="rd">08‑09</td><td>21:07 ET</td><td class="rs">16/16</td><td class="rf">—</td><td class="rw">7 waiting</td></tr>
-<tr data-status="ok"><td class="rd">08‑09</td><td>09:06 ET</td><td class="rs">15/15</td><td class="rf">—</td><td class="rw">6 waiting</td></tr>
-<tr data-status="ok"><td class="rd">08‑08</td><td>21:12 ET</td><td class="rs">15/15</td><td class="rf">—</td><td class="rw">6 waiting</td></tr>
-<tr data-status="ok"><td class="rd">08‑08</td><td>09:06 ET</td><td class="rs">14/14</td><td class="rf">—</td><td class="rw">5 waiting</td></tr>
+<tr data-status="ok"><td class="rd">08‑10</td><td>09:07 ET</td><td class="rs">16/16</td><td class="rf">none</td><td class="rw">10 waiting</td></tr>
+<tr data-status="ok"><td class="rd">08‑09</td><td>21:07 ET</td><td class="rs">16/16</td><td class="rf">none</td><td class="rw">7 waiting</td></tr>
+<tr data-status="ok"><td class="rd">08‑09</td><td>09:06 ET</td><td class="rs">15/15</td><td class="rf">none</td><td class="rw">6 waiting</td></tr>
+<tr data-status="ok"><td class="rd">08‑08</td><td>21:12 ET</td><td class="rs">15/15</td><td class="rf">none</td><td class="rw">6 waiting</td></tr>
+<tr data-status="ok"><td class="rd">08‑08</td><td>09:06 ET</td><td class="rs">14/14</td><td class="rf">none</td><td class="rw">5 waiting</td></tr>
 <tr data-status="check"><td class="rd">08‑07</td><td>21:10 ET</td><td class="rs">15/15</td><td class="rf">6 to check</td><td class="rw">9 waiting</td></tr>
-<tr data-status="ok"><td class="rd">08‑07</td><td>09:09 ET</td><td class="rs">14/14</td><td class="rf">—</td><td class="rw">8 waiting</td></tr>
+<tr data-status="ok"><td class="rd">08‑07</td><td>09:09 ET</td><td class="rs">14/14</td><td class="rf">none</td><td class="rw">8 waiting</td></tr>
 <tr data-status="flagged"><td class="rd">08‑06</td><td>21:15 ET</td><td class="rs">15/15</td><td class="rf">1 problem · 2 to check</td><td class="rw">10 waiting</td></tr>
 <tr data-status="flagged"><td class="rd">08‑06</td><td>09:06 ET</td><td class="rs">14/14</td><td class="rf">4 problems · 1 to check</td><td class="rw">13 waiting</td></tr>
 <tr data-status="flagged"><td class="rd">08‑05</td><td>21:11 ET</td><td class="rs">15/15</td><td class="rf">4 problems · 10 to check</td><td class="rw">13 waiting</td></tr>
 <tr data-status="check"><td class="rd">08‑05</td><td>09:06 ET</td><td class="rs">13/13</td><td class="rf">2 to check</td><td class="rw">11 waiting</td></tr>
 <tr data-status="check"><td class="rd">08‑04</td><td>23:44 ET</td><td class="rs">13/13</td><td class="rf">3 to check</td><td class="rw">11 waiting</td></tr>
-<tr data-status="ok"><td class="rd">08‑04</td><td>22:53 ET</td><td class="rs">13/13</td><td class="rf">—</td><td class="rw">11 waiting</td></tr>
+<tr data-status="ok"><td class="rd">08‑04</td><td>22:53 ET</td><td class="rs">13/13</td><td class="rf">none</td><td class="rw">11 waiting</td></tr>
 <tr data-status="flagged"><td class="rd">08‑04</td><td>22:39 ET</td><td class="rs part">9/12</td><td class="rf">19 anomalies</td><td class="rw">4 waiting</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="sheet-hint reveal" aria-hidden="true">Slide — the record runs 5 columns</p>
+        <p class="sheet-hint reveal" aria-hidden="true">Slide: the record runs 5 columns</p>
 
-        <p class="fig reveal">The first three entries are the night the system was brought up — including its 9/12 first attempt, kept here because a record that starts clean is a record that started late. A partial cycle is printed as it happened — its report names the step that did not finish — and nothing moved without verification.</p>
+        <p class="fig reveal">The first three entries are the night the system was brought up, including its 9/12 first attempt. They stay because a record that starts clean is a record that started late. A partial cycle is printed as it happened; its report names the step that did not finish, and nothing moved without verification.</p>
         <p class="fig reveal">Last entry <strong><!--nx:latest-entry-->17‑Nov 08:19 ET<!--/nx:latest-entry--></strong>. Entries are transcribed from the run’s own reports, in batches, so the record can trail the runner by some days; it never runs ahead of it. Machine‑readable at <a href="/assets/runs.json">/assets/runs.json</a>.</p>
-        <p class="fig reveal">A note, dated 29‑Sep, correcting the one dated 29‑Aug: the reports never went silent after 19‑Aug. Their subject line changed and part of them were filtered as spam, so they went unread; every surviving report is now transcribed. Three — 26‑Aug 09:23, 27‑Aug 09:17 and 29‑Aug 21:17 — sat in spam long enough for the mail provider to delete them. Their summary lines survive, so their steps and flags are printed; their queue reads “not preserved”. Nothing here is guessed.</p>
+        <p class="fig reveal">A note, dated 29‑Sep, correcting the one dated 29‑Aug: the reports never went silent after 19‑Aug. Their subject line changed and part of them were filtered as spam, so they went unread; every surviving report is now transcribed. Three of them (26‑Aug 09:23, 27‑Aug 09:17 and 29‑Aug 21:17) sat in spam long enough for the mail provider to delete them. Their summary lines survive, so their steps and flags are printed; their queue reads “not preserved”. Nothing here is guessed.</p>
       </div>
     </section>
   </main>
@@ -293,8 +294,8 @@
   <footer class="foot">
     <div class="foot-ticker" aria-hidden="true">
       <div class="foot-ticker-track">
-        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps on the latest recorded cycle / 1,255 tests in CI / 470/470 shipments on the three flights checked / 0 human steps on a flight that passes its gates / runs twice a day / air-cargo logistics, South America to Miami</span>
-        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps on the latest recorded cycle / 1,255 tests in CI / 470/470 shipments on the three flights checked / 0 human steps on a flight that passes its gates / runs twice a day / air-cargo logistics, South America to Miami</span>
+        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps on the cycle of <!--nx:latest-entry-->17‑Nov 08:19 ET<!--/nx:latest-entry--> / 1,260 tests before every push, 1,255 again in CI / 470/470 shipments on the three flights checked / 0 human steps on a flight that passes its gates / twice a day, 12 hours apart / air-cargo logistics, South America to Miami</span>
+        <span><!--nx:latest-steps-->34/34<!--/nx:latest-steps--> steps on the cycle of <!--nx:latest-entry-->17‑Nov 08:19 ET<!--/nx:latest-entry--> / 1,260 tests before every push, 1,255 again in CI / 470/470 shipments on the three flights checked / 0 human steps on a flight that passes its gates / twice a day, 12 hours apart / air-cargo logistics, South America to Miami</span>
       </div>
     </div>
     <div class="shell">
@@ -317,7 +318,7 @@
       <div class="foot-base">
         <span class="foot-coords">25.7617 N / 80.1918 W - MIA / ET <span data-foottime></span></span>
         <span class="status"><span class="beacon"></span> record to <!--nx:latest-entry-->17‑Nov 08:19 ET<!--/nx:latest-entry--></span>
-        <span>© <span data-year>2026</span> Noctix — software that runs itself.</span>
+        <span>© <span data-year>2026</span> NOCTIX. Software that runs itself.</span>
       </div>
     </div>
   </footer>

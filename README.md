@@ -1,6 +1,6 @@
 # noctix.dev
 
-The site of Noctix, the pre-launch software studio of Lucas Utreras Acevedo.
+The site of NOCTIX, the pre-launch software studio of Lucas Utreras Acevedo.
 Hand-written HTML, CSS and JavaScript. No framework, no build step, no
 trackers, no cookies.
 
